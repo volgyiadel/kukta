@@ -1,0 +1,22 @@
+<?php
+
+namespace App\Models;
+
+use Illuminate\Database\Eloquent\Model;
+
+class StepCategory extends Model
+{
+    protected $table = 'step_category';
+
+    public $timestamps = false;
+
+    protected $fillable = [
+        'name',
+        'thumbnail',
+    ];
+
+    public function steps()
+    {
+        return $this->hasMany(Step::class, 'step_category_id');
+    }
+}

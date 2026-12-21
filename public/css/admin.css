@@ -1,0 +1,219 @@
+.admin_box {
+    background: #fff;
+    border: 1px solid #ECE3D8;
+    border-radius: 4px;
+    padding: 24px 32px 32px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+    width: 100%;
+    margin: 0 auto;
+}
+
+.edit_orange {
+    background-color: #e67e22;
+}
+
+.edit_orange:hover {
+    background-color: #d35400;
+}
+
+.remove_row {
+    background: none;
+    border: none;
+    color: #dc3545;
+    font-size: 1.2rem;
+    line-height: 1;
+    cursor: pointer;
+    padding: 0.25rem 0.5rem;
+}
+
+.remove_row:hover {
+    color: #c82333;
+}
+
+.remove_row:disabled {
+    color: #ccc;
+    cursor: not-allowed;
+}
+
+.category_group h3 {
+    margin-bottom: 0.25rem;
+}
+
+.category_group {
+    margin-bottom: 1rem;
+}
+
+.ingredient_top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 1rem;
+}
+
+.ingredient_search {
+    display: flex;
+    gap: 0.5rem;
+    max-width: 500px;
+}
+
+.top_buttons {
+    display: flex;
+    gap: 0.5rem;
+    margin-right: 0.8rem;
+}
+
+.delete_button:disabled {
+    background-color: #ccc;
+    cursor: not-allowed;
+}
+
+.ingredient_search input[type="text"] {
+    flex: 1;
+}
+
+.ingredient_search .edit_button,
+.ingredient_search .clear_button {
+    flex-shrink: 0;
+}
+
+.clear_button {
+    display: inline-block;
+    padding: 8px 16px;
+    background-color: #666;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 4px;
+}
+
+.clear_button:hover {
+    background-color: #333;
+}
+
+.admin_table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 1rem;
+    overflow-wrap: normal;
+}
+
+.admin_table th,
+.admin_table td {
+    padding: 0.6rem 0.8rem;
+    border-bottom: 1px solid #ddd;
+    text-align: left;
+}
+
+.admin_table th a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.table_buttons {
+    white-space: nowrap;
+}
+
+.admin_table .table_buttons {
+    text-align: right;
+    width: 1%;
+}
+
+.admin_table th.table_buttons {
+    text-align: center;
+}
+
+.table_buttons .edit_button,
+.table_buttons .delete_button {
+    display: inline-block;
+    min-width: 105px;
+    text-align: center;
+}
+
+.admin_table tbody tr:hover {
+    background: #fff4e6;
+}
+
+.user_avatar {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.small_image {
+    width: 60px;
+    height: 60px;
+    border-radius: 4px;
+    object-fit: cover;
+}
+
+.ingredient_form {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    gap: 0.75rem;
+}
+
+#new_ingredient {
+    margin-top: 1rem;
+}
+
+.ingredient_form label {
+    display: flex;
+    flex-direction: column;
+    font-size: 0.85rem;
+    color: #666;
+}
+
+.ingredient_form input {
+    padding: 0.4rem 0.6rem;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    margin-top: 0.2rem;
+}
+
+.ingredient_form input[name="name"] {
+    width: 12rem;
+}
+
+.ingredient_form input[type="number"] {
+    width: 6rem;
+}
+
+@media (max-width: 768px) {
+    .admin_box {
+        padding: 16px;
+    }
+
+    .ingredient_top {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0.5rem;
+    }
+
+    .ingredient_search {
+        max-width: none;
+    }
+
+    .ingredient_search input[type="text"] {
+        min-width: 0;
+    }
+
+    .top_buttons {
+        margin-right: 0;
+    }
+
+    .top_buttons a {
+        flex: 1;
+    }
+
+    .admin_table {
+        display: block;
+        overflow-x: auto;
+    }
+
+    .ingredient_form label,
+    .ingredient_form input[name="name"],
+    .ingredient_form input[type="number"] {
+        width: 100%;
+    }
+}

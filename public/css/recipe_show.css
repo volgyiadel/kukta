@@ -1,0 +1,538 @@
+.success_box {
+    margin-top: 1.5rem;
+    padding: 0.9rem 1.2rem;
+    background: rgba(40, 167, 69, 0.12);
+    border: 1px solid #28a745;
+    border-radius: 4px;
+    color: #28a745;
+    font-weight: 600;
+}
+
+.recipe_page .back_button {
+    margin-top: 1.5rem;
+    margin-bottom: 0;
+}
+
+.banner {
+    position: relative;
+    width: 100%;
+    height: 300px;
+    overflow: hidden;
+    border-radius: 8px;
+    background-color: #fff;
+}
+
+.banner_image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.recipe_title {
+    font-size: 2.5rem;
+    margin: 0 0 0.5rem 0;
+    color: #333;
+}
+
+.left_column,
+.right_column {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.recipe_info {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    margin-bottom: 1rem;
+    flex-wrap: wrap;
+}
+
+.author {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.author_avatar {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 1px solid #ccc;
+}
+
+.date {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    color: #666;
+}
+
+.info_icon {
+    display: inline-flex;
+}
+
+.info_icon svg {
+    width: 1.2rem;
+    height: 1.2rem;
+}
+
+.recipe_description {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: #333;
+}
+
+.recipe_top {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr;
+    gap: 2rem;
+    margin-bottom: 2rem;
+    margin-top: 0.75rem;
+}
+
+.steps_card {
+    margin-bottom: 2rem;
+}
+
+.ingredients_list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.ingredients_list .ingredient_item {
+    justify-content: space-between;
+    gap: 1rem;
+}
+
+.quantity {
+    font-weight: 600;
+    color: #e67e22;
+    min-width: 100px;
+}
+
+.ingredient_name {
+    color: #333;
+    text-align: right;
+}
+
+.allergens_box {
+    background: #fff;
+    border: 1px solid #dc3545;
+    border-radius: 4px;
+    padding: 1rem 1.25rem;
+}
+
+.mobile_only {
+    display: none;
+}
+
+.allergens_list {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.5rem;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.allergen {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    padding: 0.3rem 0.75rem;
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 999px;
+    font-size: 0.9rem;
+    color: #333;
+}
+
+.steps_list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.step_number {
+    flex-shrink: 0;
+    width: 36px;
+    height: 36px;
+    background: #e67e22;
+    color: #fff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 600;
+    font-size: 1rem;
+}
+
+.step_text {
+    margin: 0;
+    line-height: 1.6;
+    padding-top: 0.4rem;
+}
+
+.banner_heart_box {
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+    background: #fff;
+    padding: 0.5rem 0.9rem;
+    border-radius: 24px;
+}
+
+.banner_bottom {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    padding: 1.5rem;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.banner_button {
+    margin-top: 0;
+    font-size: 1.15rem;
+    padding: 1rem 2.2rem;
+    border: 2px solid transparent;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.35);
+    background: #e8f3e1;
+    color: #4F8A32;
+}
+
+.banner_button .assistant_icon {
+    width: 1.8em;
+    height: 1.8em;
+}
+
+.banner_button:hover {
+    background: #d6eacb;
+    color: #4F8A32;
+}
+
+.banner_heart {
+    background: #fff;
+    border: none;
+    font-size: 1.2rem;
+    cursor: pointer;
+    padding: 0;
+    line-height: 1;
+    transition: transform 0.2s;
+    color: #e74c3c;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.banner_heart:hover {
+    transform: scale(1.2);
+}
+
+.banner_heart.favorited svg {
+    fill: currentColor;
+}
+
+.rating_top {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    margin: 10px 0 6px 0;
+    text-decoration: none;
+}
+
+.rating_top .stars {
+    font-size: 1.3rem;
+    color: #f5a623;
+    letter-spacing: 2px;
+}
+
+.rating_top .rating_number {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: #333;
+}
+
+.rating_top .review_count {
+    font-size: 0.9rem;
+    color: #888;
+}
+
+.ratings {
+    display: flex;
+    gap: 3rem;
+    align-items: center;
+}
+
+.ratings_left {
+    text-align: center;
+    min-width: 150px;
+}
+
+.average {
+    font-size: 3.5rem;
+    font-weight: 700;
+    color: #e67e22;
+    line-height: 1;
+}
+
+.average_stars {
+    margin: 0.5rem 0;
+    font-size: 1.5rem;
+    letter-spacing: 2px;
+}
+
+.average_stars .star {
+    color: #DBD3C8;
+}
+
+.average_stars .star.filled {
+    color: #e67e22;
+}
+
+.vote_count {
+    color: #666;
+    font-size: 0.9rem;
+}
+
+.ratings_right {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.bar {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.bar_label {
+    min-width: 30px;
+    font-weight: 600;
+    color: #333;
+    font-size: 0.9rem;
+}
+
+.bar_bg {
+    flex: 1;
+    height: 8px;
+    background: #F1EBE2;
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.bar_fill {
+    height: 100%;
+    background: #e67e22;
+}
+
+.bar_number {
+    min-width: 30px;
+    text-align: right;
+    color: #666;
+    font-size: 0.9rem;
+}
+
+.line {
+    border-top: 1px solid #ddd;
+    margin: 1.5rem 0;
+}
+
+.my_rating {
+    text-align: center;
+}
+
+.my_rating_title {
+    font-size: 1.2rem;
+    margin-bottom: 1rem;
+    color: #333;
+}
+
+.my_stars {
+    display: flex;
+    justify-content: center;
+    margin: 1rem 0;
+}
+
+.star_button {
+    padding: 0 0.25rem;
+    background: none;
+    font-size: 2.5rem;
+    line-height: 1.2;
+    color: #D3C9BC;
+}
+
+.star_button.filled,
+.star_button:hover {
+    color: #e67e22;
+}
+
+.my_rating_text {
+    color: #666;
+    font-size: 0.95rem;
+    margin-top: 0.5rem;
+}
+
+.login_text {
+    font-size: 1.1rem;
+    color: #666;
+}
+
+.login_text a {
+    color: #e67e22;
+    font-weight: 600;
+    text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+    .recipe_top {
+        grid-template-columns: 1fr;
+    }
+
+    .recipe_title {
+        line-height: 1.2;
+    }
+
+    .recipe_info {
+        gap: 0.75rem 1.25rem;
+    }
+
+    .author_avatar {
+        width: 26px;
+        height: 26px;
+    }
+
+    .ratings {
+        flex-direction: column;
+    }
+
+    .ratings_left {
+        min-width: auto;
+    }
+
+    .star_button {
+        font-size: 1.75rem;
+    }
+
+
+    .recipe_top {
+        gap: 1rem;
+        margin-bottom: 1rem;
+    }
+
+    .left_column,
+    .right_column {
+        gap: 1rem;
+    }
+
+    .steps_card {
+        margin-bottom: 1rem;
+    }
+
+    .desktop_only {
+        display: none;
+    }
+
+    .mobile_only {
+        display: block;
+        margin-bottom: 1rem;
+    }
+
+    .box,
+    .allergens_box {
+        padding: 14px;
+    }
+
+    .box_title {
+        font-size: 1.15rem;
+        margin-bottom: 0.75rem;
+        padding-bottom: 0.5rem;
+    }
+
+    .title_icon svg {
+        width: 1.2rem;
+        height: 1.2rem;
+    }
+
+    .banner {
+        height: 200px;
+    }
+
+    .banner_heart_box {
+        top: 0.6rem;
+        right: 0.6rem;
+        padding: 0.35rem 0.7rem;
+    }
+
+    .banner_bottom {
+        padding: 0.75rem;
+    }
+
+    .banner_button {
+        font-size: 0.95rem;
+        padding: 0.6rem 1.2rem;
+    }
+
+    .banner_button .assistant_icon {
+        width: 1.5em;
+        height: 1.5em;
+    }
+
+    .recipe_title {
+        font-size: 1.6rem;
+    }
+
+    .recipe_description {
+        font-size: 1rem;
+        line-height: 1.6;
+    }
+
+    .rating_top .stars {
+        font-size: 1.1rem;
+    }
+
+    .rating_top .rating_number {
+        font-size: 1rem;
+    }
+
+    .ingredient_item {
+        padding: 0.5rem 0;
+    }
+
+    .step_item {
+        gap: 0.75rem;
+        padding: 0.75rem 0;
+    }
+
+    .step_number {
+        width: 30px;
+        height: 30px;
+        font-size: 0.9rem;
+    }
+
+    .step_text {
+        padding-top: 0.2rem;
+    }
+
+    .ratings {
+        gap: 1.25rem;
+    }
+
+    .average {
+        font-size: 2rem;
+    }
+
+    .average_stars {
+        font-size: 1.2rem;
+    }
+}

@@ -1,0 +1,21 @@
+<?php
+
+namespace App\Models;
+
+use Illuminate\Database\Eloquent\Model;
+
+class MealTime extends Model
+{
+    protected $table = 'meal_time';
+
+    public $timestamps = false;
+
+    protected $fillable = [
+        'name',
+    ];
+
+    public function recipes()
+    {
+        return $this->belongsToMany(Recipe::class, 'meal_time_recipe', 'meal_time_id', 'recipe_id');
+    }
+}

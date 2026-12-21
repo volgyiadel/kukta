@@ -1,0 +1,502 @@
+html {
+    overscroll-behavior-x: none;
+}
+
+body.assistant_page header,
+body.assistant_page .footer,
+body.assistant_page .up_button {
+    display: none;
+}
+
+body.assistant_page main {
+    max-width: none;
+    padding: 0;
+}
+
+body.assistant_page {
+    overflow: hidden;
+    height: 100vh;
+}
+
+.assistant {
+    min-height: 100vh;
+    background-color: #FAF6F0;
+    overflow: hidden;
+}
+
+.exit_button {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: rgba(0, 0, 0, 0.55);
+    color: #fff;
+    z-index: 600;
+}
+
+.exit_button:hover {
+    background: rgba(0, 0, 0, 0.75);
+}
+
+.exit_button svg {
+    width: 1.25rem;
+    height: 1.25rem;
+}
+
+.screen {
+    display: none;
+}
+
+.screen.active {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    overflow: hidden;
+    animation: assistantFade 0.3s ease;
+}
+
+@keyframes assistantFade {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+.intro {
+    position: relative;
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-size: cover;
+    background-position: center;
+}
+
+.intro::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(255, 255, 255, 0.35);
+}
+
+.intro_inside {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.5rem;
+    width: 100%;
+    max-width: 944px;
+    padding: 3rem 140px;
+}
+
+.white_box {
+    width: 100%;
+    padding: 32px;
+    background: rgba(255, 255, 255, 0.97);
+    border: 1px solid #ECE3D8;
+    border-radius: 4px;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+}
+
+.intro_text {
+    text-align: center;
+}
+
+.greeting {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.intro_text h1 {
+    margin-bottom: 0.8rem;
+    font-size: 2rem;
+    color: #1a1a1a;
+}
+
+.intro_text p {
+    line-height: 1.7;
+}
+
+.mascot_box {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    margin-bottom: 0.8rem;
+}
+
+.greeting .mascot_box {
+    margin-bottom: 0;
+}
+
+.mascot {
+    position: relative;
+    width: 252px;
+    height: 216px;
+}
+
+.mascot_image {
+    width: 100%;
+    height: 100%;
+}
+
+.speech_bubble {
+    position: absolute;
+    left: 71%;
+    top: 6%;
+    padding: 0.5rem 0.8rem;
+    background: #fff;
+    border: 2px solid #7CBF4F;
+    border-radius: 14px 14px 14px 4px;
+    font-family: Georgia, serif;
+    font-size: 1.1rem;
+    font-weight: 600;
+    line-height: 1.3;
+    color: #2A2A28;
+    text-align: left;
+    white-space: nowrap;
+}
+
+.big_title {
+    margin-bottom: 1.5rem;
+    text-align: center;
+    font-size: 2rem;
+}
+
+.ingredients_page {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    padding: 2rem 140px;
+}
+
+.ingredients_box {
+    width: 100%;
+    max-width: 1200px;
+    padding: 32px;
+    text-align: center;
+}
+
+.ingredient_grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 12px;
+    list-style: none;
+}
+
+.ingredient_box {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    padding: 28px;
+    background: #fff;
+    border: 1px solid #ECE3D8;
+    border-radius: 4px;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+    min-width: 0;
+}
+
+.amount {
+    font-weight: 700;
+    color: #e67e22;
+    white-space: nowrap;
+}
+
+.ingredient_text {
+    flex: 1;
+    min-width: 0;
+    text-align: right;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.step_page {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    padding: 3rem 140px;
+}
+
+.step_box {
+    width: 100%;
+    max-width: 680px;
+    min-height: 480px;
+    padding: 32px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.step_image {
+    width: 200px;
+    height: 200px;
+    margin-bottom: 1rem;
+}
+
+.big_number {
+    width: 64px;
+    height: 64px;
+    margin-bottom: 1.2rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: #e67e22;
+    color: #fff;
+    font-size: 1.6rem;
+    font-weight: 700;
+}
+
+.step_big_text {
+    max-width: 620px;
+    font-size: 1.25rem;
+    line-height: 1.8;
+}
+
+.finish_page {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    padding: 3rem 140px;
+}
+
+.finish_box {
+    width: 100%;
+    max-width: 680px;
+    padding: 32px;
+    text-align: center;
+}
+
+.rate_stars {
+    display: flex;
+    justify-content: center;
+    font-size: 2.75rem;
+    margin: 0.5rem 0 0.4rem;
+}
+
+.rate_star {
+    padding: 0 4px;
+    background: none;
+    font-size: inherit;
+    line-height: 1.2;
+    color: #ccc;
+}
+
+.rate_star.filled,
+.rate_star:hover {
+    color: #e67e22;
+}
+
+.rate_text {
+    margin: 0.4rem 0 1rem;
+    color: #666;
+}
+
+.rate_text a {
+    color: #e67e22;
+    font-weight: 600;
+}
+
+.side {
+    position: fixed;
+    top: 0;
+    height: 100vh;
+    width: 160px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    z-index: 500;
+}
+
+.left_side {
+    left: 0;
+}
+
+.right_side {
+    right: 0;
+}
+
+.side:hover {
+    background: rgba(255, 255, 255, 0.5);
+}
+
+.arrow_button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 88px;
+    height: 88px;
+    padding: 0;
+    border-radius: 50%;
+    background: #e67e22;
+    color: #fff;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.3);
+}
+
+.arrow_button svg {
+    width: 2.5rem;
+    height: 2.5rem;
+}
+
+.arrow_button:hover {
+    background: #d35400;
+}
+
+.arrow_button:disabled {
+    background: #e67e22;
+    opacity: 0.3;
+    cursor: not-allowed;
+    box-shadow: none;
+}
+
+.step_counter {
+    position: fixed;
+    top: 1.25rem;
+    left: 1.25rem;
+    padding: 0.35rem 1rem;
+    border-radius: 20px;
+    background: rgba(0, 0, 0, 0.55);
+    color: #fff;
+    font-size: 0.9rem;
+    font-weight: 600;
+    z-index: 500;
+}
+
+@media (max-width: 1024px) {
+    .ingredient_grid {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (max-width: 768px) {
+    .intro_inside,
+    .ingredients_page,
+    .step_page,
+    .finish_page {
+        padding: 3rem 1rem 6rem;
+    }
+
+    .screen.active {
+        justify-content: flex-start;
+    }
+
+    .last_screen.active {
+        justify-content: center;
+    }
+
+    .white_box,
+    .ingredients_box,
+    .step_box,
+    .finish_box {
+        padding: 20px;
+    }
+
+    .intro_text h1 {
+        font-size: 1.5rem;
+    }
+
+    .mascot {
+        width: 160px;
+        height: 137px;
+        margin-right: 120px;
+    }
+
+    .finish_box .mascot {
+        margin-right: 0;
+    }
+
+    .speech_bubble {
+        left: 80%;
+        width: 150px;
+        white-space: normal;
+    }
+
+    .big_title {
+        font-size: 1.4rem;
+    }
+
+    .ingredient_grid {
+        grid-template-columns: 1fr;
+    }
+
+    .ingredient_box {
+        padding: 14px;
+    }
+
+    .step_box {
+        min-height: 0;
+    }
+
+    .step_image {
+        width: 140px;
+        height: 140px;
+    }
+
+    .big_number {
+        width: 48px;
+        height: 48px;
+        margin-bottom: 0.8rem;
+        font-size: 1.25rem;
+    }
+
+    .step_big_text {
+        font-size: 1.05rem;
+        line-height: 1.6;
+    }
+
+    .rate_stars {
+        font-size: 2.25rem;
+    }
+
+    .side {
+        top: auto;
+        bottom: 1rem;
+        width: auto;
+        height: auto;
+    }
+
+    .left_side {
+        left: 1rem;
+    }
+
+    .right_side {
+        right: 1rem;
+    }
+
+    .side:hover {
+        background: none;
+    }
+
+    .arrow_button {
+        width: 60px;
+        height: 60px;
+    }
+
+    .arrow_button svg {
+        width: 1.75rem;
+        height: 1.75rem;
+    }
+
+    .step_counter {
+        top: auto;
+        bottom: 30px;
+        left: 50%;
+        transform: translateX(-50%);
+        background: rgba(230, 126, 34, 0.7);
+    }
+}
